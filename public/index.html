@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarogya Hospital - Premium Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <i class="fas fa-heartbeat"></i>
+            </div>
+            <p>Loading Aarogya Hospital...</p>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>Aarogya  Hospital</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                <li><a href="#appointment" class="nav-link">Book Appointment</a></li>
+                <li><a href="user-login.html" class="nav-link">Patient Login</a></li>
+                <li><a href="user-dashboard.html" class="nav-link">My Appointments</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="admin-login.html" class="nav-link">Admin</a></li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+  </div>
+</div>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-slide-up">
+                    Premium Healthcare <span class="gradient-text">Powered by AI</span>
+
+                </h1>
+                <p class="hero-subtitle animate-slide-up delay-1">
+                    Experience world-class medical care with cutting-edge AI technology. 
+                    Your health, our priority.
+                </p>
+                <div class="hero-buttons animate-slide-up delay-2">
+                    <a href="#appointment" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i> Book Appointment
+                    </a>
+                   
+                </div>
+            </div>
+  <div class="hero-image animate-slide-up delay-3">
+    <div class="hero-graphic">
+
+        <img src="image/image copy 11.png" alt="Aarogya Hospital" class="hospital-img">
+
+        <div class="cards-area">
+            <div class="floating-card card-1">
+                <i class="fas fa-heartbeat"></i>
+            </div>
+
+            <div class="floating-card card-2">
+                <i class="fas fa-user-md"></i>
+            </div>
+
+            <div class="floating-card card-3">
+                <i class="fas fa-stethoscope"></i>
+            </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+                </div> 
+            </div>
+        </div>
+    </section>
+
+<!-- Services Section -->
+<section id="services" class="services">
+    <div class="container">
+        <div class="section-header animate-fade-in">
+            <h2>Centres of Excellence</h2>
+            <p>
+                Comprehensive multispeciality healthcare services delivered by expert doctors,
+                advanced technology, and compassionate care.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card animate-slide-up">
+                <div class="service-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <h3>Heart Institute</h3>
+                <p>Advanced cardiac care, ECG, angiography, heart surgery, and cardiac emergency support.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-1">
+                <div class="service-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Neurosciences</h3>
+                <p>Expert treatment for brain, spine, stroke, migraine, epilepsy, and nerve disorders.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-2">
+                <div class="service-icon">
+                    <i class="fas fa-ribbon"></i>
+                </div>
+                <h3>Cancer Care</h3>
+                <p>Comprehensive oncology services including diagnosis, chemotherapy, and cancer consultation.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-3">
+                <div class="service-icon">
+                    <i class="fas fa-bone"></i>
+                </div>
+                <h3>Orthopaedics</h3>
+                <p>Bone, joint, fracture, arthritis, spine, and joint replacement care by specialists.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-4">
+                <div class="service-icon">
+                    <i class="fas fa-lungs"></i>
+                </div>
+                <h3>Respiratory Care</h3>
+                <p>Treatment for asthma, lung infection, breathing problems, COPD, and chest diseases.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-5">
+                <div class="service-icon">
+                    <i class="fas fa-stomach"></i>
+                </div>
+                <h3>Gastroenterology</h3>
+                <p>Advanced care for stomach, liver, pancreas, digestion, acidity, and intestinal problems.</p>
+            </div>
+
+            <div class="service-card animate-slide-up">
+                <div class="service-icon">
+                    <i class="fas fa-kidneys"></i>
+                </div>
+                <h3>Kidney Care</h3>
+                <p>Nephrology, dialysis support, kidney disease management, and urinary health services.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-1">
+                <div class="service-icon">
+                    <i class="fas fa-baby"></i>
+                </div>
+                <h3>Mother & Child Care</h3>
+                <p>Complete maternity, pregnancy, newborn, child care, vaccination, and pediatric services.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-2">
+                <div class="service-icon">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <h3>General Medicine</h3>
+                <p>Consultation for fever, infections, diabetes, BP, thyroid, weakness, and routine illness.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-3">
+                <div class="service-icon">
+                    <i class="fas fa-vials"></i>
+                </div>
+                <h3>Diagnostics & Lab</h3>
+                <p>Blood tests, health checkups, digital reports, imaging, scans, and pathology services.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-4">
+                <div class="service-icon">
+                    <i class="fas fa-ambulance"></i>
+                </div>
+                <h3>24/7 Emergency</h3>
+                <p>Round-the-clock ambulance, trauma care, ICU support, emergency doctors, and rapid response.</p>
+            </div>
+
+            <div class="service-card animate-slide-up delay-5">
+                <div class="service-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>AI Health Assistant</h3>
+                <p>Smart symptom guidance, appointment support, health queries, and patient assistance anytime.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+   <!-- Doctors Section -->
+<section id="doctors" class="doctors">
+    <div class="container">
+        <div class="section-header animate-fade-in">
+            <h2>Our Expert Doctors</h2>
+            <p>Experienced specialists for advanced, trusted, and compassionate healthcare</p>
+        </div>
+
+        <div class="doctors-grid">
+
+            <!-- Heart Institute -->
+            <div class="doctor-card animate-slide-up">
+                <div class="doctor-image">
+                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500&h=600&fit=crop&crop=faces" alt="Dr. Rajesh Sharma">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="rajesh">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Rajesh Sharma</h3>
+                    <p class="specialty">Senior Cardiologist</p>
+                    <p class="experience">18+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.9 (214)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Neurosciences -->
+            <div class="doctor-card animate-slide-up delay-1">
+                <div class="doctor-image">
+                    <img src="image/image copy 2.png" alt="Dr. Abhishek Kumar">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="abhishek">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Abhishek Kumar</h3>
+                    <p class="specialty">Neuro & Spine Specialist</p>
+                    <p class="experience">12+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.8 (168)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cancer Care -->
+            <div class="doctor-card animate-slide-up delay-2">
+                <div class="doctor-image">
+                    <img src="image/image copy 5.png" alt="Dr. Meera Kapoor">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="meera">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Meera Kapoor</h3>
+                    <p class="specialty">Medical Oncologist</p>
+                    <p class="experience">15+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.9 (176)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Orthopaedics -->
+            <div class="doctor-card animate-slide-up delay-3">
+                <div class="doctor-image">
+                    <img src="image/image copy 3.png" alt="Dr. Vikram Singh">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="vikram">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Vikram Singh</h3>
+                    <p class="specialty">Orthopaedic Surgeon</p>
+                    <p class="experience">16+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.8 (192)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Respiratory Care -->
+            <div class="doctor-card animate-slide-up delay-4">
+                <div class="doctor-image">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&h=600&fit=crop&crop=faces" alt="Dr. Amit Verma">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="amit">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Amit Verma</h3>
+                    <p class="specialty">Pulmonologist</p>
+                    <p class="experience">14+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.7 (143)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gastroenterology -->
+            <div class="doctor-card animate-slide-up delay-5">
+                <div class="doctor-image">
+                    <img src="image/image copy 6.png" alt="Dr. Nidhi Agarwal">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="nidhi">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Nidhi Agarwal</h3>
+                    <p class="specialty">Gastroenterologist</p>
+                    <p class="experience">13+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.8 (151)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kidney Care -->
+            <div class="doctor-card animate-slide-up">
+                <div class="doctor-image">
+                    <img src="image/image copy.png" alt="Dr. Saurabh Mishra">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="saurabh">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Saurabh Mishra</h3>
+                    <p class="specialty">Nephrologist</p>
+                    <p class="experience">11+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.7 (128)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mother & Child Care -->
+            <div class="doctor-card animate-slide-up delay-1">
+                <div class="doctor-image">
+                    <img src="image/image copy 8.png" alt="Dr. Priya Gupta">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="priya">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Priya Gupta</h3>
+                    <p class="specialty">Gynecologist & Child Care</p>
+                    <p class="experience">17+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>5.0 (231)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- General Medicine -->
+            <div class="doctor-card animate-slide-up delay-2">
+                <div class="doctor-image">
+                    <img src="image/image.png" alt="Dr. Anil Tiwari">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="anil">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Anil Tiwari</h3>
+                    <p class="specialty">General Physician</p>
+                    <p class="experience">20+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.9 (267)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diagnostics & Lab -->
+            <div class="doctor-card animate-slide-up delay-3">
+                <div class="doctor-image">
+                    <img src="image/image copy 7.png" alt="Dr. Kavita Rao">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="kavita">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Kavita Rao</h3>
+                    <p class="specialty">Pathology & Diagnostics</p>
+                    <p class="experience">10+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.7 (119)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency -->
+            <div class="doctor-card animate-slide-up delay-4">
+                <div class="doctor-image">
+                    <img src="image/image copy 4.png" alt="Dr. Rakesh Yadav">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="rakesh">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Rakesh Yadav</h3>
+                    <p class="specialty">Emergency & Trauma Care</p>
+                    <p class="experience">13+ Years Experience</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>4.8 (178)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Health Assistant -->
+            <div class="doctor-card animate-slide-up delay-5">
+                <div class="doctor-image">
+                    <img src="image/image copy 9.png" alt="AI Health Assistant">
+                    <div class="doctor-overlay">
+                        <a href="#appointment" class="doctor-link" data-doctor="ai">
+                            <i class="fas fa-robot"></i> Ask AI
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>SmartCare AI Assistant</h3>
+                    <p class="specialty">AI Health Guidance</p>
+                    <p class="experience">24/7 Symptom Support</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>AI Support</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment">
+        <div class="container">
+            <div class="appointment-container">
+                <div class="appointment-content animate-slide-up">
+                    <h2>Book Your Appointment</h2>
+                    <p>Schedule your visit with our expert doctors today</p>
+                    <form id="appointmentForm" class="appointment-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Full Name" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email Address" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number" required>
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                               <select id="doctor" required>
+    <option value="">Select Doctor / Department</option>
+
+    <option value="rajesh">Dr. Rajesh Sharma - Heart Institute</option>
+    <option value="abhishek">Dr. Abhishek Kumar - Neurosciences</option>
+    <option value="meera">Dr. Meera Kapoor - Cancer Care</option>
+    <option value="vikram">Dr. Vikram Singh - Orthopaedics</option>
+    <option value="amit">Dr. Amit Verma - Respiratory Care</option>
+    <option value="nidhi">Dr. Nidhi Agarwal - Gastroenterology</option>
+    <option value="saurabh">Dr. Saurabh Mishra - Kidney Care</option>
+    <option value="priya">Dr. Priya Gupta - Mother & Child Care</option>
+    <option value="anil">Dr. Anil Tiwari - General Medicine</option>
+    <option value="kavita">Dr. Kavita Rao - Diagnostics & Lab</option>
+    <option value="rakesh">Dr. Rakesh Yadav - 24/7 Emergency</option>
+    <option value="ai">SmartCare AI Assistant</option>
+</select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">
+                            <i class="fas fa-calendar-check"></i> Book Appointment
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2>Contact Us</h2>
+                <p>We're here to help. Get in touch with us anytime.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info animate-slide-up">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Gorakhpur City<br>Uttar Pradesh,209402</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Emergency</h3>
+                            <a href="tel:654" class="emergency-phone">654</a>
+                            <p>Available 24/7</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Mon - Sun: 24 Hours</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map animate-slide-up delay-1">
+                    <iframe 
+                        src="https://www.google.com/maps?q=Gorakhpur,%20Uttar%20Pradesh,%20India&output=embed" 
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Chatbot -->
+    <div id="aiChatbot" class="ai-chatbot">
+        <div class="ai-chatbot-header">
+            <div class="ai-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div>
+                <h4>SmartCare AI Assistant</h4>
+                <span class="status">Online</span>
+            </div>
+            <button class="close-chat" id="closeChat">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="ai-chatbot-messages" id="chatMessages">
+            <div class="message ai-message">
+                <div class="message-content">
+                    Hello! I'm SmartCare AI Assistant. How can I help you today? Tell me about any symptoms or ask about our services.
+                </div>
+            </div>
+        </div>
+        <div class="ai-chatbot-input">
+            <div class="input-container">
+                <input type="text" id="chatInput" placeholder="Type your message... (e.g., 'I have a headache and fever')">
+                <button id="sendMessage">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="typing-indicator" id="typingIndicator">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <i class="fas fa-check-circle success-icon"></i>
+            <h3>Appointment Booked!</h3>
+            <p>Thank you! Your appointment has been successfully scheduled. We'll contact you soon to confirm.</p>
+            <button class="btn btn-primary" id="closeModal">Close</button>
+        </div>
+    </div>
+    <footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo + About -->
+    <div class="footer-section">
+      <h2 class="footer-logo">
+        <i class="fas fa-heartbeat"></i> Aarogya Hospital
+      </h2>
+      <p>
+        Providing world-class healthcare with AI-powered solutions.  
+        Your health, our priority.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#appointment">Appointment</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-section">
+      <h3>Services</h3>
+      <ul>
+        <li>Cardiology</li>
+        <li>Neurology</li>
+        <li>Pediatrics</li>
+        <li>Emergency Care</li>
+        <li>Pharmacy</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Gorakhpur, India</p>
+      <p><i class="fas fa-phone"></i> +91 9876543210</p>
+      <p><i class="fas fa-envelope"></i> smartcare@email.com</p>
+
+      <!-- Social Icons -->
+      <div class="footer-social">
+        <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Aarogya Hospital | Designed by Govind Thakur</p>
+  </div>
+</footer>
+<button class="floating-ai-btn ai-chat-trigger">
+    <i class="fas fa-robot"></i>
+    <span>Ask</span>
+</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

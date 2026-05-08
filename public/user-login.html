@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Login</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #eef2ff, #f8fafc);
+      color: #0f172a;
+      margin: 0;
+    }
+
+    .auth-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .auth-box {
+      width: 100%;
+      max-width: 430px;
+      background: #ffffff;
+      padding: 35px 30px;
+      border-radius: 22px;
+      box-shadow: 0 25px 60px rgba(15, 23, 42, 0.12);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-sizing: border-box;
+    }
+
+    .auth-logo {
+      text-align: center;
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+    }
+
+    .auth-box h2 {
+      text-align: center;
+      font-size: 1.9rem;
+      margin: 0 0 8px;
+      color: #0f172a;
+    }
+
+    .auth-subtitle {
+      text-align: center;
+      color: #64748b;
+      margin: 0 0 28px;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .auth-box input {
+      width: 100%;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 1rem;
+      outline: none;
+      transition: 0.3s ease;
+      box-sizing: border-box;
+    }
+
+    .auth-box input:focus {
+      border-color: #eb253f;
+      box-shadow: 0 0 0 4px rgba(235, 37, 63, 0.12);
+    }
+
+    .auth-box button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #eb253f, #798dc3);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .auth-box button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 35px rgba(235, 37, 63, 0.28);
+    }
+
+    .auth-link {
+      text-align: center;
+      margin-top: 18px;
+      color: #64748b;
+      font-size: 0.95rem;
+    }
+
+    .auth-link a {
+      color: #eb253f;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .auth-link a:hover {
+      text-decoration: underline;
+    }
+
+    #msg {
+      margin-top: 14px;
+      text-align: center;
+      color: #dc2626;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .auth-box {
+        padding: 28px 22px;
+      }
+
+      .auth-box h2 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="auth-page">
+    <div class="auth-box">
+      <div class="auth-logo">🏥</div>
+
+      <h2>Patient Login</h2>
+      <p class="auth-subtitle">Login to book and track your appointments</p>
+
+      <input type="email" id="email" placeholder="Email Address">
+      <input type="password" id="password" placeholder="Password">
+
+      <button onclick="loginUser()">Login</button>
+
+      <p id="msg"></p>
+
+      <p class="auth-link">
+        New patient? <a href="user-register.html">Register here</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="user-login.js"></script>
+</body>
+</html>
